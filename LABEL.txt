@@ -1,0 +1,26 @@
+============================================================
+DOCTOR RICK 1.0 — by AARPOTECH
+Captain Rick commanding · Stable Build, declared 2026-12-22
+============================================================
+SIX INSTRUMENTS · ONE SUITE · $20
+  1. Captain Rick's Just Examination — read-only drive diagnosis
+  2. The Spin Man — the deep surface exercise pass
+  3. Total Defrag — ordered rewrite, hash-verified
+  4. The Captain's Updater — app updates, list shown first
+  5. The Second in Command — verifiable uninstaller, with receipt
+  6. CPU Peak Meter — the whole-system meter
+
+PLATFORM LABEL — printed plain, on the Captain's order:
+Runs on today's operating systems — Windows 11, backwards
+compatible to Windows 10 (Python 3) — and on today's drives:
+HDD, SSD and NVMe, as mounted drives, folders and drive images,
+FROM INSIDE the system. SMART health counters ride aboard when
+the free smartmontools is installed; without it the Examination
+prints SMART: STANDBY and says so.
+The boot-underneath edition — working the live system drive
+from below the OS, the way the old DOS tools do — is the one
+frontier left, and it is NOT in this box. What is in this box
+works today, and every instrument prints its law before it acts.
+
+Donations: PayPal rmetcough@gmail.com · gofund.me/7d165f8b
+All sales final. #DontGiveUp #GodIsGood
